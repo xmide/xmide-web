@@ -1,0 +1,22 @@
+# The languages of web pages. No entry: the plugin has no code. The IDE colours the files with
+# the grammar and the queries of each language.
+id = "xmide.web"
+name = "HTML and CSS"
+version = "0.1.0"
+api_version = "0.1"
+
+[[contributes.languages]]
+id = "html"
+name = "HTML"
+patterns = ["*.html", "*.htm", "*.xhtml"]
+grammar = "html/grammar.wasm"
+highlights = "html/highlights.scm"
+# The CSS in style, and what is in script, which is for other plugins to colour.
+injections = "html/injections.scm"
+
+[[contributes.languages]]
+id = "css"
+name = "CSS"
+patterns = ["*.css"]
+grammar = "css/grammar.wasm"
+highlights = "css/highlights.scm"
