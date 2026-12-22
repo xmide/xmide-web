@@ -11,6 +11,10 @@ plugin for it is installed, and data (`type="application/ld+json"`) if one for J
 [xmide-data](https://github.com/xmide/xmide-data). Without them it is plain, and nothing else
 changes.
 
+**Toggle Line Comment** (cmd-/) and **Toggle Block Comment** (shift-alt-a) comment out and back
+in, as `<!-- -->` in HTML and `/* */` in CSS. What is in `<style>` and `<script>` is commented
+as HTML too, which is wrong there: write those by hand.
+
 It has no code: it is a manifest, and for each language a
 [tree-sitter](https://tree-sitter.github.io) grammar and the query that says what to colour,
 all in this folder and ready to use. Nothing has to be built.

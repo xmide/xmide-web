@@ -13,6 +13,8 @@ grammar = "html/grammar.wasm"
 highlights = "html/highlights.scm"
 # The CSS in style, and what is in script, which is for other plugins to colour.
 injections = "html/injections.scm"
+# How comments are written, for commenting out and back in. Neither language has one for a line.
+block_comment = ["<!--", "-->"]
 
 [[contributes.languages]]
 id = "css"
@@ -20,3 +22,4 @@ name = "CSS"
 patterns = ["*.css"]
 grammar = "css/grammar.wasm"
 highlights = "css/highlights.scm"
+block_comment = ["/*", "*/"]
